@@ -1,0 +1,8 @@
+{
+  "scope": "TAP v13 测试协议流输出器，按 1..planned 严格单调递增序号生成 ok / not ok / # SKIP 协议行并拦截超额发射。",
+  "domain": "计划数、已发射计数、通过/跳过标志共 36 组协议发射验证。",
+  "mutant": [
+    "    if tap.emitted >= tap.planned {",
+    "    if tap.emitted > tap.planned {"
+  ]
+}
