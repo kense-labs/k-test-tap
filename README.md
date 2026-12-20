@@ -1,6 +1,6 @@
 # k-test-tap
 
-K0854 · 测试协议输出 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0854 · 测试协议输出 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 TAP v13 测试协议流输出器，按 1..planned 严格单调递增序号生成 ok / not ok / # SKIP 协议行并拦截超额发射。
 
@@ -11,7 +11,7 @@ TAP v13 测试协议流输出器，按 1..planned 严格单调递增序号生成
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import test_tap;`：
 
 ```sh
-k add kense-labs/k-test-tap --version "^0.1.0"
+k add kense-labs/k-test-tap --version "^0.1.1"
 k lock
 k audit
 ```
