@@ -1,4 +1,4 @@
-namespace core;
+namespace test_tap_core;
 
 import std;
 

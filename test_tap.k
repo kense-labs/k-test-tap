@@ -1,7 +1,7 @@
 namespace test_tap;
 
 import std;
-import .internal.core;
+import .internal.test_tap_core;
 
 struct TapStream {
     planned: i64 = 4,
@@ -33,7 +33,7 @@ fn emit_test(tap: TapStream&, passed: bool, skipped: bool, desc: const u8[:]) ->
     tap.emitted += 1;
     if !passed && !skipped { tap.failed += 1; }
     var buf: u8[>..] = [];
-    core::format_tap_line(buf, tap.emitted, passed, skipped, desc);
+    test_tap_core::format_tap_line(buf, tap.emitted, passed, skipped, desc);
     var res = TapLine { ok: true, rc: 0, test_num: tap.emitted, .. };
     res.line = buf[..];
     return res;
