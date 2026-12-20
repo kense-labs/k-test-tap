@@ -11,5 +11,8 @@ fn main() {
     let over = test_tap::emit_test(tap, true, false, "extra");
     assert(!over.ok && over.rc == 2);
     assert(test_tap::tap_diagnostic(over.rc) == "tap_plan_exceeded");
+    assert(test_tap::tap_diagnostic(99) == "unknown_error");
+    let e1 = test_tap::emit_test(tap, true, false, "");
+    assert(!e1.ok && e1.rc == 1);
     print("E2E OK");
 }
